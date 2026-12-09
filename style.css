@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fc;
+    color: #222;
+}
+header {
+    background-color: #172554;
+    padding: 20px 8%;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    color: white;
+    font-size: 26px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    color: #93c5fd;
+}
+#home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background-color: #dbeafe;
+}
+
+.home-content h3 {
+    font-size: 25px;
+}
+
+.home-content h1 {
+    font-size: 55px;
+    color: #172554;
+    margin: 15px 0;
+}
+
+.home-content h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.home-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #172554;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background-color: #2563eb;
+}
+section:not(#home) {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+section:not(#home) h1 {
+    color: #172554;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+#about p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill {
+    background-color: white;
+    padding: 20px 35px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px #00000015;
+    font-weight: bold;
+}
+
+.skill:hover {
+    background-color: #dbeafe;
+}
+.project-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.project-card {
+    background-color: white;
+    padding: 30px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+.project-card h2 {
+    color: #172554;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    line-height: 1.6;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+#contact p {
+    margin: 15px;
+    font-size: 17px;
+}
+
+#contact a {
+    color: #2563eb;
+    text-decoration: none;
+}
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+@media (max-width: 650px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav ul li {
+        margin-left: 0;
+    }
+
+    .home-content h1 {
+        font-size: 38px;
+    }
+
+    .home-content h2 {
+        font-size: 22px;
+    }
+
+    section:not(#home) {
+        padding: 50px 6%;
+    }
+}
+
+/* Education Section */
+
+#education {
+    background-color: #dbeafe;
+}
+
+.education-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+/* B.Tech and Intermediate Cards */
+
+.education-card {
+    background-color: white;
+    width: 350px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #00000015;
+    text-align: left;
+    border-left: 5px solid #172554;
+}
+
+.education-card h2 {
+    color: #172554;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.education-card h3 {
+    color: #2563eb;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.education-card p {
+    color: #555;
+    font-size: 15px;
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+.education-card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+/* Profile Picture */
+.profile {
+    width: 350px;
+    height: 350px;
+    border: 6px solid #38bdf8;
+    border-radius: 50%;
+    padding: 0;
+    overflow: hidden;
+    margin: 30px auto;
+    box-sizing: border-box;
+}
+
+.profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
